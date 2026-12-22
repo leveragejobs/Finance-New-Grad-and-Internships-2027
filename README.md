@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 204 · **Updated:** 2026-12-21 UTC
+**Total jobs:** 202 · **Updated:** 2026-12-22 UTC
 
 ## How to use
 
@@ -165,7 +165,6 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | Sierra Central Credit Union | Financial Services Associate I - IV Full Time 32 Hours | Red Bluff, CA | Full-time | 2026-11-24 | [Apply](https://www.leveragejobs.com/jobs/external/2929a8b5-f6fe-4ac3-ba42-f083eccd78f8?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | GoFundMe | Finance Intern, Summer 2027 | San Francisco, CA | Internship | 2026-11-23 | [Apply](https://www.leveragejobs.com/jobs/external/6255b758-15f0-47cf-92a3-4faf9e51d9ed?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Harrison Street | Summer 2027 Accounting Intern | Chicago, IL | Internship | 2026-11-23 | [Apply](https://www.leveragejobs.com/jobs/external/b29d741b-778a-4728-94c0-6d303a2123f4?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
-| Frazier &#38; Deeter | Campus 2027 Spring Tax Intern | Huntsville, Alabama, United States / Huntsville, Huntsville, Alabama, United States | Internship | 2026-11-23 | [Apply](https://www.leveragejobs.com/jobs/external/304c2449-7c3b-41b0-a2f3-f107d1a4a380?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | The Brattle Group | Research Analyst Intern (Economics &#38; Finance) - Summer 2027 | Chicago, Illinois, United States / Chicago, Chicago, Illinois, United States / Washington, D.C., Washington, District of Columbia, United States | Internship | 2026-11-20 | [Apply](https://www.leveragejobs.com/jobs/external/148f9183-d0be-4ae3-96b0-fb6f1d029754?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Galaxy | 2027 FP&#38;A Intern - NYC | New York / New York, New York, New York, United States | Internship | 2026-11-20 | [Apply](https://www.leveragejobs.com/jobs/external/f84f4c4b-317d-41c9-a48e-b7016f63a879?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Fanatics Collectibles | Summer 2027 Intern - Accounting &#38; Finance Automation Intern | Los Angeles, CA, United States / Los Angeles, Los Angeles, California, United States | Internship | 2026-11-20 | [Apply](https://www.leveragejobs.com/jobs/external/ef5fb7f1-cfce-41dc-b84b-c47f5f526e1c?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
@@ -215,4 +214,3 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | smxtech | Cleared On Site Junior Financial Business Analyst/Functional Systems Analyst (5800) | Arlington, VA / cBEYONData | Full-time | 2026-10-29 | [Apply](https://www.leveragejobs.com/jobs/external/4569abb3-2e54-4119-b2ee-a9045dbd3ca2?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Westmount Realty Group LLC | Intern - Property Accounting (Commercial &#38; Multifamily) | Dallas, TX | Internship | 2026-10-28 | [Apply](https://www.leveragejobs.com/jobs/external/2ee5bbda-63cc-4a90-a1bc-4f27d0cc2f06?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | optimadermatologycareers | Junior Staff Accountant | Portsmouth, NH (Corporate) / Portsmouth, NH (Corporate), Portsmouth, New Hampshire, United States | Full-time | 2026-10-28 | [Apply](https://www.leveragejobs.com/jobs/external/0499bb3d-5876-465d-8fa7-68fd6c20dde6?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
-| Theodore Roosevelt Medora Foundation | Accounting Intern | Medora, ND | Internship | 2026-10-22 | [Apply](https://www.leveragejobs.com/jobs/external/67a81fdf-f826-4eb0-a692-1ac4972bb446?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
