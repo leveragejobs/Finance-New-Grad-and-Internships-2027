@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 172 · **Updated:** 2026-12-26 UTC
+**Total jobs:** 174 · **Updated:** 2026-12-27 UTC
 
 ## How to use
 
@@ -25,11 +25,11 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | EY | Financial Services Risk, Process and Controls (Internal Audit), Insurance - Senior | New York, NY | Full-time | 2026-12-23 | [Apply](https://www.leveragejobs.com/jobs/external/36cc609f-2ec5-48b7-a4fb-7ed40514bd24?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Balance Health | Junior Accountant | USA | Full-time | 2026-12-23 | [Apply](https://www.leveragejobs.com/jobs/external/56d2dc77-ceac-4b53-94d0-727631c6bfa1?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Watterson Environmental Group | Financial Intern | Schaumburg, IL | Internship | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/64347ab0-b528-46f5-8ee5-abaff0ed9b96?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
+| PURIS | Accounting Intern | Minneapolis, MN | Internship | 2026-12-21 | [Apply](https://www.leveragejobs.com/jobs/external/005f014a-ba70-4743-835f-066320145268?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | utt | Junior Insurance Premium Auditor – General Liability | San Jose, Costa Rica / Far East , Karachi, Sindh, Pakistan / LATAM, Lima, Peru / Remote: EMEA, Cairo, Egypt / Remote:LATAM, Mexico, Mexico | Full-time | 2026-12-21 | [Apply](https://www.leveragejobs.com/jobs/external/7f2a0ce8-3712-49cf-9124-d209da71fb96?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Henry &#38; Peters | Accounting Internships - Spring 2028 | Tyler, Texas | Internship | 2026-12-20 | [Apply](https://www.leveragejobs.com/jobs/external/ccb6f246-bbdb-487a-8f4a-9c053f59b985?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Henry &#38; Peters | Accounting Internships - Summer 2028 | Tyler, Texas | Internship | 2026-12-20 | [Apply](https://www.leveragejobs.com/jobs/external/f1daf854-013c-4d80-9c4d-a84bb46a3d79?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Crowe Soberman | Junior Staff Accountant 2027 | Toronto, Ontario | Full-time | 2026-12-20 | [Apply](https://www.leveragejobs.com/jobs/external/fe5c3ade-48ec-415c-81f3-1151e2242a07?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
-| Four Inc. | Accounting &#38; Finance Intern | Herndon, Virginia | Internship | 2026-12-19 | [Apply](https://www.leveragejobs.com/jobs/external/d8848321-456e-493e-8f4b-4fad9fbcbf9b?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | BGC Engineering | Junior Accounting Clerk Co-op (8 Months) | Vancouver, British Columbia | Internship | 2026-12-19 | [Apply](https://www.leveragejobs.com/jobs/external/48176d86-4c09-424f-98bb-08d94a84aab5?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Setpoint Medical Corporation | Quality, Design Assurance Internship/Co-Op | Valencia, CA | Internship | 2026-12-19 | [Apply](https://www.leveragejobs.com/jobs/external/c0312516-cb44-4b1e-865e-6710ee67c589?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Oliver, Rainey &#38; Wojtek, LLP | Tax Intern (Spring 2028) | San Angelo, Texas | Internship | 2026-12-19 | [Apply](https://www.leveragejobs.com/jobs/external/cd72dbab-a956-4cb2-9140-0321f47f00e1?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
@@ -101,6 +101,7 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | Retire SMART Holdings, Inc. | Financial Advisor Intern | Omaha, Nebraska | Internship | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/c67c9be4-b28b-468e-b15a-d3bc4a2b6920?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Media Works | Billing Intern | Baltimore, Maryland | Internship | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/46e73a6c-cef9-4993-aba3-b99d5c48c2e9?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | INB National Association | Accounting Internship 2027 January-April | INB Montvale Branch | Internship | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/7ec80195-0278-45fe-9f02-3980db008b76?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
+| RUBINO AND COMPANY CHARTERED | Audit (Affordable Housing and Real Estate) Winter Internship | Bethesda, MD | Internship | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/5fb9cf35-1826-44ec-b89d-77a38e41dfc8?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | BPM LLP | Tax Intern (Winter 2027) - Full Time | San Jose, CA / San Francisco, CA | Internship | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/6387f26e-196f-426f-8870-357be3d4faea?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | BPM LLP | Tax Intern (Winter 2027)- Part Time | San Jose, CA / San Francisco, CA | Internship | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/3eba64e7-7fc2-49e5-8b72-6270c64b4c48?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Colorado Legal Services | Summer Law Student Internship – Low Income Taxpayer Clinic | Denver, Colorado | Internship | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/c8c2db59-f8bb-42ea-8f1c-49a435bb30dd?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
@@ -179,6 +180,7 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | Schneider Downs | 2028 Tax Winter Intern | Columbus, Ohio, United States / Columbus, OH, Columbus, Ohio, United States | Internship | 2026-11-11 | [Apply](https://www.leveragejobs.com/jobs/external/8672570d-2257-4022-934f-7654f6d11ec4?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | SingerLewak | Entry Level Tax Staff | Las Vegas, Nevada | Full-time | 2026-11-11 | [Apply](https://www.leveragejobs.com/jobs/external/4c1014d5-8d42-41bd-a5c9-2633e2e2ad7f?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Tower Research Capital | Finance Intern | New York / New York, New York, NY, United States | Internship | 2026-11-10 | [Apply](https://www.leveragejobs.com/jobs/external/588c64f3-62ca-4603-8430-8b72cca9fde5?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
+| WLS Companies | Accounting / Human Resources Intern | Highland Heights, OH | Internship | 2026-11-10 | [Apply](https://www.leveragejobs.com/jobs/external/a6b86746-0403-4851-99b5-40db0ab1f4ec?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Schneider Downs | 2028 Tax Summer Intern | Columbus, Ohio, United States / Columbus, OH, Columbus, Ohio, United States | Internship | 2026-11-05 | [Apply](https://www.leveragejobs.com/jobs/external/109e7772-0962-4f16-8da4-95cab8a79bc4?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Schneider Downs | 2028 Tax Summer Intern | Pittsburgh, Pennsylvania, United States / Pittsburgh, PA, Pittsburgh, Pennsylvania, United States | Internship | 2026-11-05 | [Apply](https://www.leveragejobs.com/jobs/external/d20a5905-2e6b-4829-b26a-e25d7c79aa8d?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
 | Schneider Downs | 2028 Audit Summer Intern | Columbus, Ohio, United States / Columbus, OH, Columbus, Ohio, United States | Internship | 2026-11-05 | [Apply](https://www.leveragejobs.com/jobs/external/5f7674db-51b0-409a-ab1d-1b55dff99df8?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad) |
