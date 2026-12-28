@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 174 · **Updated:** 2026-12-27 UTC
+**Total jobs:** 174 · **Updated:** 2026-12-28 UTC
 
 ## How to use
 
